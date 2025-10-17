@@ -21,7 +21,7 @@
   "devDependencies": {
     "@commitlint/cli": "^8.3.5",
     "@commitlint/config-conventional": "^8.3.4",
-    "@nestjs/common": "6.10.14",
+    "@nestjs/common": "10.4.16",
     "@nestjs/core": "^6.7.2",
     "@nestjs/cqrs": "^6.1.0",
     "@nestjs/platform-express": "^6.11.1",
