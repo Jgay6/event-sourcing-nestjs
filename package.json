@@ -19,7 +19,7 @@
     "mongodb": "^3.5.2"
   },
   "devDependencies": {
-    "@commitlint/cli": "^8.3.5",
+    "@commitlint/cli": "^20.4.1",
     "@commitlint/config-conventional": "^8.3.4",
     "@nestjs/common": "6.10.14",
     "@nestjs/core": "^6.7.2",
